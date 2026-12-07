@@ -1,5 +1,5 @@
 # 💫 About Me:
-Im Computer Engineering & Electronics Student
+I'm an Computer Engineering & Electronics student passionate about C programming, hardware design, and web/software development.
 
 
 ## 🌐 Socials:
