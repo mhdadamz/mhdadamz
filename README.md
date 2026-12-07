@@ -1,5 +1,5 @@
 # 💫 About Me:
-Student
+Im Computer Engineering & Electronics Student
 
 
 ## 🌐 Socials:
